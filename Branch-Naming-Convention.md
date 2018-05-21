@@ -19,3 +19,7 @@ Branches created should be named using the following format:
 ```
 ft-resources-rest-endpoints-111504508
 ```
+OR
+```
+ft/111504508/resources-rest-endpoints
+```
