@@ -3,11 +3,12 @@
 Atomic commits should be made with the format:
 
 ```
-[story-type #[pivotal-tracker-id]] Description of task that has been implemented.
+<commit-title>[story-type] Description of the task that has been implemented.
 ```
 
 `story-type` - Indicates the context of the branch. Should be one of:
 
+`commit title` - Indicating if the commit is a
 - Feature
 - Bug
 - Chore
@@ -15,5 +16,5 @@ Atomic commits should be made with the format:
 **Example**
 
 ```
-[Feature #111504652] Add status code assertion in tests
+feat(status-code): Add status code assertion in tests
 ```
